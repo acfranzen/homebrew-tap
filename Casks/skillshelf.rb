@@ -1,6 +1,6 @@
 cask "skillshelf" do
-  version "1.0.4"
-  sha256 "cb97e5bcea1d27089b612509ece43cc6833cfd00a9fb5a4a5e572741ae2f7e02"
+  version "1.1.0"
+  sha256 "f519c384a7a2d9a2f17690fd8605f82534c1c9a02f6586c65fe8a8a64a964097"
 
   url "https://github.com/acfranzen/skillshelf/releases/download/v#{version}/SkillShelf-v#{version}.zip"
   name "SkillShelf"
